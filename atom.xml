@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, Rail Map Toolkit team</rights>
   <subtitle>Catch our latest news and updates about Rail Map Toolkit, a powerful tool for generating railway maps.</subtitle>
   <title>Rail Map Toolkit Blog</title>
-  <updated>2026-12-26T10:01:54.980Z</updated>
+  <updated>2026-12-26T12:24:42.208Z</updated>
   <entry>
     <author>
       <name>Rail Map Toolkit team</name>
@@ -28,7 +28,7 @@
       <![CDATA[<p>Rail Map Toolkit has just received a suite-wide localization upgrade! Alongside adding French, Spanish, and Russian, we have also refreshed all five existing interface languages so every app feels more consistent and natural to use.</p>]]>
     </summary>
     <title>Now in Eight Languages! A Full Localization Refresh for Rail Map Toolkit</title>
-    <updated>2026-12-26T10:01:54.980Z</updated>
+    <updated>2026-12-26T12:24:42.208Z</updated>
   </entry>
   <entry>
     <author>
@@ -47,7 +47,7 @@
       <![CDATA[<p>¡El Kit de planos ferroviarios estrena una actualización multilingüe en toda la suite! Además de incorporar francés, español y ruso, hemos revisado y pulido los cinco idiomas anteriores para que todas las aplicaciones se sientan más coherentes y naturales.</p>]]>
     </summary>
     <title>¡Ahora en 8 idiomas! Actualización multilingüe del Kit de planos ferroviarios</title>
-    <updated>2026-12-26T10:01:54.980Z</updated>
+    <updated>2026-12-26T12:24:42.208Z</updated>
   </entry>
   <entry>
     <author>
@@ -66,34 +66,15 @@
       <![CDATA[<p>La Boîte à outils de plans ferroviaires fait peau neuve côté langues ! En plus d’accueillir le français, l’espagnol et le russe, nous avons revu et harmonisé les cinq langues existantes pour offrir une expérience plus cohérente et naturelle dans chaque application.</p>]]>
     </summary>
     <title>Désormais en 8 langues ! Mise à jour multilingue de la Boîte à outils de plans ferroviaires</title>
-    <updated>2026-12-26T10:01:54.980Z</updated>
+    <updated>2026-12-26T12:24:42.208Z</updated>
   </entry>
   <entry>
     <author>
       <name>Rail Map Toolkit team</name>
     </author>
-    <category term="地下鉄路線図工具一式" scheme="http://railmapgen.org/rmt-blog/tags/%E5%9C%B0%E4%B8%8B%E9%89%84%E8%B7%AF%E7%B7%9A%E5%9B%B3%E5%B7%A5%E5%85%B7%E4%B8%80%E5%BC%8F/"/>
-    <category term="多言語" scheme="http://railmapgen.org/rmt-blog/tags/%E5%A4%9A%E8%A8%80%E8%AA%9E/"/>
-    <category term="更新" scheme="http://railmapgen.org/rmt-blog/tags/%E6%9B%B4%E6%96%B0/"/>
-    <content>
-      <![CDATA[<p>地下鉄路線図工具一式の全応用工具にわたる多言語更新をお届けします！フランス語・スペイン語・ロシア語に新たに対応したほか、既存の5言語も全面的に見直し、どの工具でもより一貫した自然な表現で使えるようになりました。</p><span id="more"></span><hr /><h2 id="用語の統一と既存5言語の見直し"><a class="markdownIt-Anchor" href="#用語の統一と既存5言語の見直し"></a> ✨ 用語の統一と既存5言語の見直し</h2><p>工具一式にさまざまな応用工具が加わるにつれ、長年の翻訳には少しずつ揺れが生じていました。同じ機能でも工具ごとに呼び方が異なったり、日本語や韓国語では未翻訳や不自然な表現が残っていたりしたのです。</p><p>そこで今回、既存の5言語をまとめて整理し、抜けていた翻訳の補完や誤訳の修正、応用工具の名称やよく使う機能の統一を行いました。</p><ul><li><strong>簡体字中国語</strong>：よく使う表現を統一し、「线路 / 线段」「平移 / 翻译」「风格 / 样式」など紛らわしい語を用途別に整理</li><li><strong>繁体字中国語（香港）</strong>：「轉乘」「月台」「上載」「產生器」など香港での自然な語彙・字形に揃え、「路綫」と「線段」の使い分けを統一</li><li><strong>英語</strong>：ボタンや見出しの大文字・小文字表記を揃え、イギリス英語の綴りと正式な応用工具名に統一</li><li><strong>日本語</strong>：未翻訳箇所を補完し、直訳調の表現を減らして日本語や鉄道分野に馴染む言い回しへ改善</li><li><strong>韓国語</strong>：未翻訳箇所の補完と誤訳の修正を行い、応用工具名や主要都市名の表記を統一</li></ul><p>あわせて、今後の更新や皆さまとの協力に向けた公開の <a href="https://github.com/railmapgen/railmapgen.github.io/wiki/Localization-Glossary">多言語化用語対照表</a> も整備しました。</p><hr /><h2 id="フランス語スペイン語ロシア語に対応"><a class="markdownIt-Anchor" href="#フランス語スペイン語ロシア語に対応"></a> 🌍 フランス語・スペイン語・ロシア語に対応</h2><p>すべての応用工具と記事が <strong>フランス語（Français）</strong>、<strong>スペイン語（Español）</strong>、<strong>ロシア語（Русский）</strong> に正式対応し、表示言語は合計8言語になりました。画面の翻訳にあわせて、日付表示や地下鉄案内表示生成器の使い方も三言語に対応しています。言語一覧からいつでも切り替えられます。</p><p><video src="/rmt-blog/images/internationalization.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="ぜひご意見をお寄せください"><a class="markdownIt-Anchor" href="#ぜひご意見をお寄せください"></a> 💬 ぜひご意見をお寄せください</h2><p>言語や地域ごとの鉄道表現には細かな違いがあります。使っていて違和感がある箇所や、より自然な訳語の提案がありましたら、ぜひ GitHub からお知らせください。</p><p>いつも応援いただきありがとうございます。引き続き制作をお楽しみください！</p>]]>
-    </content>
-    <id>http://railmapgen.org/rmt-blog/ja-JP/localization-unification-and-eight-languages/</id>
-    <link href="http://railmapgen.org/rmt-blog/ja-JP/localization-unification-and-eight-languages/"/>
-    <published>2026-12-23T16:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>地下鉄路線図工具一式の全応用工具にわたる多言語更新をお届けします！フランス語・スペイン語・ロシア語に新たに対応したほか、既存の5言語も全面的に見直し、どの工具でもより一貫した自然な表現で使えるようになりました。</p>]]>
-    </summary>
-    <title>8言語対応へ！地下鉄路線図工具一式の多言語大幅更新</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Rail Map Toolkit team</name>
-    </author>
+    <category term="업데이트" scheme="http://railmapgen.org/rmt-blog/tags/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8/"/>
     <category term="철도 노선도 툴킷" scheme="http://railmapgen.org/rmt-blog/tags/%EC%B2%A0%EB%8F%84-%EB%85%B8%EC%84%A0%EB%8F%84-%ED%88%B4%ED%82%B7/"/>
     <category term="다국어" scheme="http://railmapgen.org/rmt-blog/tags/%EB%8B%A4%EA%B5%AD%EC%96%B4/"/>
-    <category term="업데이트" scheme="http://railmapgen.org/rmt-blog/tags/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8/"/>
     <content>
       <![CDATA[<p>철도 노선도 툴킷 전체 앱에 걸쳐 대규모 다국어 업데이트가 적용되었습니다! 프랑스어, 스페인어, 러시아어 지원을 새롭게 추가하는 동시에, 기존 5개 인터페이스 언어도 전반적으로 다듬어 어느 앱에서나 더 일관되고 자연스럽게 사용할 수 있습니다.</p><span id="more"></span><hr /><h2 id="용어-통일과-기존-5개-언어-정비"><a class="markdownIt-Anchor" href="#용어-통일과-기존-5개-언어-정비"></a> ✨ 용어 통일과 기존 5개 언어 정비</h2><p>툴킷의 앱이 늘어나면서 그동안 쌓여 온 번역에도 조금씩 어긋남이 생겼습니다. 같은 기능이 앱마다 다르게 불리거나, 일본어와 한국어 인터페이스에 빠진 항목과 어색한 표현이 남아 있었습니다.</p><p>이번 업데이트에서는 기존 5개 언어를 한꺼번에 정비해 빠진 번역을 채우고 오래된 오역을 바로잡았으며, 앱 이름과 자주 쓰는 기능의 표현도 통일했습니다.</p><ul><li><strong>중국어 간체</strong>: 자주 쓰는 표현을 통일하고 노선(“线路”)과 선분(“线段”), 이동(“平移”)과 번역(“翻译”), 스타일 구분 등 헷갈리기 쉬운 용어를 문맥에 맞게 정리</li><li><strong>중국어 번체(홍콩)</strong>: “轉乘”, “月台”, “上載”, “產生器” 등 홍콩 현지 용어와 자형에 맞추고 &quot;路綫&quot;과 “線段” 표기를 통일</li><li><strong>영어</strong>: 버튼과 레이블의 대소문자 형식을 통일하고 영국식 철자를 일관되게 유지하며 정식 앱 이름을 사용</li><li><strong>일본어</strong>: 누락된 번역을 채우고 어색한 직역을 줄여 일본어와 철도 용어에 더 자연스럽게 다듬음</li><li><strong>한국어</strong>: 누락된 번역을 채우고 오역을 수정했으며, 앱 이름과 주요 지명의 한글 표기를 통일</li></ul><p>앞으로의 업데이트와 커뮤니티 협업을 위해 공개 <a href="https://github.com/railmapgen/railmapgen.github.io/wiki/Localization-Glossary">현지화 용어집</a>도 함께 정리했습니다.</p><hr /><h2 id="프랑스어-스페인어-러시아어-추가"><a class="markdownIt-Anchor" href="#프랑스어-스페인어-러시아어-추가"></a> 🌍 프랑스어, 스페인어, 러시아어 추가</h2><p>이제 모든 앱과 블로그에서 <strong>프랑스어(Français)</strong>, <strong>스페인어(Español)</strong>, **러시아어(Русский)**를 정식으로 지원해 총 8개 언어로 이용할 수 있습니다. 인터페이스 번역과 함께 날짜 표시와 철도 안내 표지 생성기 사용 안내도 새 언어에 맞게 준비했습니다. 언어 메뉴에서 언제든지 바꿔 보세요.</p><p><video src="/rmt-blog/images/internationalization.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="함께-더-다듬어-주세요"><a class="markdownIt-Anchor" href="#함께-더-다듬어-주세요"></a> 💬 함께 더 다듬어 주세요</h2><p>언어와 지역마다 철도 표현의 미묘한 차이가 있습니다. 사용하다 어색한 문구를 발견하거나 더 자연스러운 번역 제안이 있다면 언제든지 GitHub를 통해 알려 주세요.</p><p>늘 응원해 주셔서 감사합니다. 즐거운 노선도 제작 되세요!</p>]]>
     </content>
@@ -104,7 +85,7 @@
       <![CDATA[<p>철도 노선도 툴킷 전체 앱에 걸쳐 대규모 다국어 업데이트가 적용되었습니다! 프랑스어, 스페인어, 러시아어 지원을 새롭게 추가하는 동시에, 기존 5개 인터페이스 언어도 전반적으로 다듬어 어느 앱에서나 더 일관되고 자연스럽게 사용할 수 있습니다.</p>]]>
     </summary>
     <title>8개 언어 지원! 철도 노선도 툴킷 다국어 전면 업데이트</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.209Z</updated>
   </entry>
   <entry>
     <author>
@@ -123,7 +104,26 @@
       <![CDATA[<p>В Наборе для схем линий вышло масштабное обновление локализации! Мы не только добавили поддержку французского, испанского и русского языков, но и привели в порядок все пять прежних языков интерфейса, чтобы каждое приложение читалось единообразно и естественно.</p>]]>
     </summary>
     <title>Теперь на 8 языках! Большое обновление локализации Набора для схем линий</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.209Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Rail Map Toolkit team</name>
+    </author>
+    <category term="更新" scheme="http://railmapgen.org/rmt-blog/tags/%E6%9B%B4%E6%96%B0/"/>
+    <category term="地下鉄路線図工具一式" scheme="http://railmapgen.org/rmt-blog/tags/%E5%9C%B0%E4%B8%8B%E9%89%84%E8%B7%AF%E7%B7%9A%E5%9B%B3%E5%B7%A5%E5%85%B7%E4%B8%80%E5%BC%8F/"/>
+    <category term="多言語" scheme="http://railmapgen.org/rmt-blog/tags/%E5%A4%9A%E8%A8%80%E8%AA%9E/"/>
+    <content>
+      <![CDATA[<p>地下鉄路線図工具一式の全応用工具にわたる多言語更新をお届けします！フランス語・スペイン語・ロシア語に新たに対応したほか、既存の5言語も全面的に見直し、どの工具でもより一貫した自然な表現で使えるようになりました。</p><span id="more"></span><hr /><h2 id="用語の統一と既存5言語の見直し"><a class="markdownIt-Anchor" href="#用語の統一と既存5言語の見直し"></a> ✨ 用語の統一と既存5言語の見直し</h2><p>工具一式にさまざまな応用工具が加わるにつれ、長年の翻訳には少しずつ揺れが生じていました。同じ機能でも工具ごとに呼び方が異なったり、日本語や韓国語では未翻訳や不自然な表現が残っていたりしたのです。</p><p>そこで今回、既存の5言語をまとめて整理し、抜けていた翻訳の補完や誤訳の修正、応用工具の名称やよく使う機能の統一を行いました。</p><ul><li><strong>簡体字中国語</strong>：よく使う表現を統一し、「线路 / 线段」「平移 / 翻译」「风格 / 样式」など紛らわしい語を用途別に整理</li><li><strong>繁体字中国語（香港）</strong>：「轉乘」「月台」「上載」「產生器」など香港での自然な語彙・字形に揃え、「路綫」と「線段」の使い分けを統一</li><li><strong>英語</strong>：ボタンや見出しの大文字・小文字表記を揃え、イギリス英語の綴りと正式な応用工具名に統一</li><li><strong>日本語</strong>：未翻訳箇所を補完し、直訳調の表現を減らして日本語や鉄道分野に馴染む言い回しへ改善</li><li><strong>韓国語</strong>：未翻訳箇所の補完と誤訳の修正を行い、応用工具名や主要都市名の表記を統一</li></ul><p>あわせて、今後の更新や皆さまとの協力に向けた公開の <a href="https://github.com/railmapgen/railmapgen.github.io/wiki/Localization-Glossary">多言語化用語対照表</a> も整備しました。</p><hr /><h2 id="フランス語スペイン語ロシア語に対応"><a class="markdownIt-Anchor" href="#フランス語スペイン語ロシア語に対応"></a> 🌍 フランス語・スペイン語・ロシア語に対応</h2><p>すべての応用工具と記事が <strong>フランス語（Français）</strong>、<strong>スペイン語（Español）</strong>、<strong>ロシア語（Русский）</strong> に正式対応し、表示言語は合計8言語になりました。画面の翻訳にあわせて、日付表示や地下鉄案内表示生成器の使い方も三言語に対応しています。言語一覧からいつでも切り替えられます。</p><p><video src="/rmt-blog/images/internationalization.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="ぜひご意見をお寄せください"><a class="markdownIt-Anchor" href="#ぜひご意見をお寄せください"></a> 💬 ぜひご意見をお寄せください</h2><p>言語や地域ごとの鉄道表現には細かな違いがあります。使っていて違和感がある箇所や、より自然な訳語の提案がありましたら、ぜひ GitHub からお知らせください。</p><p>いつも応援いただきありがとうございます。引き続き制作をお楽しみください！</p>]]>
+    </content>
+    <id>http://railmapgen.org/rmt-blog/ja-JP/localization-unification-and-eight-languages/</id>
+    <link href="http://railmapgen.org/rmt-blog/ja-JP/localization-unification-and-eight-languages/"/>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>地下鉄路線図工具一式の全応用工具にわたる多言語更新をお届けします！フランス語・スペイン語・ロシア語に新たに対応したほか、既存の5言語も全面的に見直し、どの工具でもより一貫した自然な表現で使えるようになりました。</p>]]>
+    </summary>
+    <title>8言語対応へ！地下鉄路線図工具一式の多言語大幅更新</title>
+    <updated>2026-12-26T12:24:42.209Z</updated>
   </entry>
   <entry>
     <author>
@@ -142,7 +142,7 @@
       <![CDATA[<p>地铁线路图工具包迎来了一次全系列的多语言升级！除了正式新增法语、西班牙语和俄语支持，我们也对原有的五种界面语言做了一次整体梳理与打磨，让工具包里的每个应用读起来更一致、更地道。</p>]]>
     </summary>
     <title>支持八种语言！地铁线路图工具包多语言全面升级</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.210Z</updated>
   </entry>
   <entry>
     <author>
@@ -161,7 +161,7 @@
       <![CDATA[<p>地鐵路綫圖工具組迎來了一次全系列的多語言升級！除了正式新增法語、西班牙語和俄語支援，我們也對原有的五種介面語言做了一次整體梳理與打磨，讓工具組裏的每個應用讀起來更一致、更地道。</p>]]>
     </summary>
     <title>支援八種語言！地鐵路綫圖工具組多語言全面升級</title>
-    <updated>2026-12-26T10:01:54.982Z</updated>
+    <updated>2026-12-26T12:24:42.210Z</updated>
   </entry>
   <entry>
     <author>
@@ -179,7 +179,7 @@
       <![CDATA[<p>Rail Map Painter 5.5 is here! This update focuses on freer line drawing, more flexible style composition, favorite tools, reusable specific attributes, and a new set of line badges and regional style additions, making complex map editing smoother.</p>]]>
     </summary>
     <title>Meet Rail Map Painter 5.5!</title>
-    <updated>2026-12-26T10:01:54.980Z</updated>
+    <updated>2026-12-26T12:24:42.208Z</updated>
   </entry>
   <entry>
     <author>
@@ -197,7 +197,7 @@
       <![CDATA[<p>¡Ya está aquí Dibujante de planos ferroviarios 5.5! Esta actualización se centra en un trazado de líneas más libre, una composición de estilos más flexible, herramientas favoritas, atributos específicos reutilizables y un nuevo conjunto de distintivos de línea y estilos regionales para agilizar la edición de planos complejos.</p>]]>
     </summary>
     <title>¡Conoce Dibujante de planos ferroviarios 5.5!</title>
-    <updated>2026-12-26T10:01:54.980Z</updated>
+    <updated>2026-12-26T12:24:42.208Z</updated>
   </entry>
   <entry>
     <author>
@@ -215,14 +215,14 @@
       <![CDATA[<p>Dessinateur de plans ferroviaires 5.5 est arrivé ! Cette mise à jour met l’accent sur un tracé de ligne plus libre, une composition de styles plus souple, des outils favoris, des attributs spécifiques réutilisables ainsi qu’une nouvelle série de badges de ligne et de styles régionaux, pour rendre l’édition de plans complexes encore plus fluide.</p>]]>
     </summary>
     <title>Découvrez Dessinateur de plans ferroviaires 5.5 !</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.209Z</updated>
   </entry>
   <entry>
     <author>
       <name>Rail Map Toolkit team</name>
     </author>
-    <category term="更新" scheme="http://railmapgen.org/rmt-blog/tags/%E6%9B%B4%E6%96%B0/"/>
     <category term="地下鉄路線図画家" scheme="http://railmapgen.org/rmt-blog/tags/%E5%9C%B0%E4%B8%8B%E9%89%84%E8%B7%AF%E7%B7%9A%E5%9B%B3%E7%94%BB%E5%AE%B6/"/>
+    <category term="更新" scheme="http://railmapgen.org/rmt-blog/tags/%E6%9B%B4%E6%96%B0/"/>
     <content>
       <![CDATA[<p>地下鉄路線図画家5.5がリリースされました！今回の更新では、より自由な路線描画、柔軟な様式構成、よく使う記号工具の管理、独自属性の再利用、さらに路線記号や地域別様式の追加により、複雑な路線図をよりスムーズに制作できるようになりました。</p><span id="more"></span><hr /><h2 id="任意角度線分"><a class="markdownIt-Anchor" href="#任意角度線分"></a> 🧭 任意角度線分</h2><p>新しい「任意角度経路」では、始点と終点の角度を個別に設定し、始点・終点の位置補正や角丸係数を調整できます。45°、90°、固定方向に縛られない折れ線を描けるため、実際の図面に近い路線の流れを表現しやすくなります。</p><p><video src="/rmt-blog/images/rmp-5-5/ray-guided-line.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="汎用路線様式"><a class="markdownIt-Anchor" href="#汎用路線様式"></a> 🧱 汎用路線様式</h2><p>新しい「汎用様式」では、複数の路線を重ねて一つの路線様式を作成できます。各路線には色、幅、不透明度、線端形状、破線の長さ、間隔を設定でき、複写、並べ替え、削除にも対応しています。特殊な路線、凡例用の線、仮の視覚案を作るときに便利です。</p><p><video src="/rmt-blog/images/rmp-5-5/generic-line-style.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="よく使う記号工具をお気に入りに"><a class="markdownIt-Anchor" href="#よく使う記号工具をお気に入りに"></a> ⭐ よく使う記号工具をお気に入りに</h2><p>左側の工具パネルにお気に入り機能が追加されました。よく使う路線様式、駅、その他節点をお気に入りに追加し、「お気に入りのみ表示」で絞り込むことで、長いリストから探す手間を減らせます。</p><p><video src="/rmt-blog/images/rmp-5-5/favorite-tools.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="️-路線様式の見本記号"><a class="markdownIt-Anchor" href="#️-路線様式の見本記号"></a> 🎛️ 路線様式の見本記号</h2><p>路線様式一覧に、実際の様式を反映した見本記号が表示されるようになりました。様式を選択する前に見た目を確認できるため、ロンドン、JR東日本、MTR、都市間鉄道など、様式数が多い場面で特に分かりやすくなります。</p><p><img src="/rmt-blog/images/rmp-5-5/line-style-icons.png" alt="路線様式の見本記号" /></p><hr /><h2 id="独自属性の複写と貼り付け"><a class="markdownIt-Anchor" href="#独自属性の複写と貼り付け"></a> 📋 独自属性の複写と貼り付け</h2><p>右クリックメニューに「独自属性を複製」と「独自属性を貼付」が追加されました。同じ種類の駅、同じ種類のその他節点、または同じ様式の線分の間で、名前、位置、その他の基本情報を変えずに独自属性だけを再利用できます。</p><p><video src="/rmt-blog/images/rmp-5-5/copy-paste-specific-attrs.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="同じ様式で接続された線分を一括選択"><a class="markdownIt-Anchor" href="#同じ様式で接続された線分を一括選択"></a> 🔗 同じ様式で接続された線分を一括選択</h2><p>線分をダブルクリックすると、接続されている同じ様式の線分をまとめて選択できます。同一区間の様式、階層順、属性をまとめて調整したいとき、線分を一つずつ複数選択する必要がなくなります。</p><p><video src="/rmt-blog/images/rmp-5-5/select-connected-lines.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="新幹線様式"><a class="markdownIt-Anchor" href="#新幹線様式"></a> 🚅 新幹線様式</h2><p>JR東日本新幹線の路線様式が追加されました。方向矢印の質感を持つ路線を描画でき、一般的な線分種類に対応し、終端装飾と組み合わせて使用できます。</p><p><img src="/rmt-blog/images/rmp-5-5/shinkansen.png" alt="新幹線様式" /></p><hr /><h2 id="jr東日本終端装飾"><a class="markdownIt-Anchor" href="#jr東日本終端装飾"></a> 🚉 JR東日本終端装飾</h2><p>JR東日本単色様式と JR東日本単色網目模様様式に、終端装飾設定が追加されました。「終端」や「他線区」などの表示を選択し、装飾を線分の始点または終点に表示できます。</p><p><img src="/rmt-blog/images/rmp-5-5/jr-east-terminal-decoration-1.png" alt="JR東日本終端装飾 1" /></p><p><img src="/rmt-blog/images/rmp-5-5/jr-east-terminal-decoration-2.png" alt="JR東日本終端装飾 2" /></p><hr /><h2 id="ロンドン地下鉄路線記号"><a class="markdownIt-Anchor" href="#ロンドン地下鉄路線記号"></a> 🚇 ロンドン地下鉄路線記号</h2><p>ロンドン地下鉄路線記号節点が追加されました。通常の路線記号と徒歩記号に対応し、路線名、徒歩先、距離を入力できます。複数の記号項目を重ねられるため、ロンドン風の注記や乗換情報を作りやすくなります。</p><p><img src="/rmt-blog/images/rmp-5-5/london-tube-line-badge.png" alt="ロンドン地下鉄路線記号" /></p><hr /><h2 id="️-武漢軌道交通記号"><a class="markdownIt-Anchor" href="#️-武漢軌道交通記号"></a> 🏙️ 武漢軌道交通記号</h2><p>武漢軌道交通路線記号節点が追加されました。さらに、武漢の乗換駅では 3 路線以上の乗換図標と乗換情報の編集に対応しました。武漢風の路線図で、路線番号と乗換図形をより完全に表現できます。</p><p><img src="/rmt-blog/images/rmp-5-5/wuhan-rt-badges.png" alt="武漢軌道交通記号" /></p><hr /><h2 id="深圳施設図標"><a class="markdownIt-Anchor" href="#深圳施設図標"></a> 🚏 深圳施設図標</h2><p>深圳の鉄道駅、都市間鉄道、フェリー、路面電車、空港の施設図標が追加されました。深圳関連の路線図で、より多くの交通接続情報を示しやすくなります。</p><p><img src="/rmt-blog/images/rmp-5-5/shenzhen-facilities.png" alt="深圳施設図標" /></p><hr /><h2 id="その他の改善"><a class="markdownIt-Anchor" href="#その他の改善"></a> ✨ その他の改善</h2><ul><li>線分経路の資料構造と計算方法をリファクタリングし、位置補正、輪郭線、アウトライン、角丸処理がより安定しました。</li><li>駅作成時に空欄の駅名を直接使用できるようになり、後からまとめて名前を入れる場合や駅名なしの下書きに便利です。</li><li>駅名を直接引き移動して独自位置へ移動できるようになりました。</li><li>節点座標入力がより堅牢になり、不正な値が計画へ直接書き込まれなくなりました。</li><li>上海 2024 施設図標を更新しました。</li><li>広東省都市間鉄道様式に灰色オプションを追加しました。</li><li>広州地下鉄路線記号が APM 様式のラインボックスに対応しました。</li><li>北京地下鉄の乗換図標を更新し、位置を修正しました。</li><li>長沙地下鉄の乗換駅に色反転オプションを追加し、駅名位置も修正しました。</li><li>描画領域の引き移動、拡大・縮小、節点移動、格子線、選択ハイライトなどの体験を改善し、タッチパッドやモバイル操作もより扱いやすくなりました。</li><li>画像と SVG 書き出し時のクリーンアップと Safari 互換性を改善し、空の描画領域、帰属表示オプション、特殊な SVG path の書き出し問題を修正しました。</li></ul>]]>
     </content>
@@ -233,14 +233,14 @@
       <![CDATA[<p>地下鉄路線図画家5.5がリリースされました！今回の更新では、より自由な路線描画、柔軟な様式構成、よく使う記号工具の管理、独自属性の再利用、さらに路線記号や地域別様式の追加により、複雑な路線図をよりスムーズに制作できるようになりました。</p>]]>
     </summary>
     <title>地下鉄路線図画家5.5登場！</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.209Z</updated>
   </entry>
   <entry>
     <author>
       <name>Rail Map Toolkit team</name>
     </author>
-    <category term="업데이트" scheme="http://railmapgen.org/rmt-blog/tags/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8/"/>
     <category term="철도 노선도 그리기" scheme="http://railmapgen.org/rmt-blog/tags/%EC%B2%A0%EB%8F%84-%EB%85%B8%EC%84%A0%EB%8F%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0/"/>
+    <category term="업데이트" scheme="http://railmapgen.org/rmt-blog/tags/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8/"/>
     <content>
       <![CDATA[<p>철도 노선도 그리기 5.5가 출시되었습니다! 이번 업데이트는 더 자유로운 노선 그리기, 더 유연한 스타일 조합, 자주 쓰는 도구 관리, 고유 속성 재사용, 그리고 여러 노선 표지 및 지역 스타일 추가에 초점을 맞췄습니다. 복잡한 노선도를 더 편하게 제작할 수 있습니다.</p><span id="more"></span><hr /><h2 id="임의-각도-선분"><a class="markdownIt-Anchor" href="#임의-각도-선분"></a> 🧭 임의 각도 선분</h2><p>새로운 &quot;임의 각도 선분&quot;에서는 시작점과 끝점의 각도를 각각 설정하고, 시작/끝 오프셋과 둥근 모서리 계수를 조정할 수 있습니다. 45°, 90° 또는 고정 방향에 제한되지 않는 꺾은선을 그릴 수 있어 실제 도면에 더 가까운 노선 흐름을 표현하기 좋습니다.</p><p><video src="/rmt-blog/images/rmp-5-5/ray-guided-line.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="일반-선분-스타일"><a class="markdownIt-Anchor" href="#일반-선분-스타일"></a> 🧱 일반 선분 스타일</h2><p>새로운 &quot;일반 스타일&quot;에서는 여러 선 레이어를 겹쳐 하나의 노선 스타일을 만들 수 있습니다. 각 레이어마다 색상, 너비, 불투명도, 선 끝 모양, 대시 길이, 간격 길이를 설정할 수 있으며, 복사, 정렬, 삭제도 가능합니다. 특수 노선, 범례용 선, 임시 시각안을 만들 때 더 편리합니다.</p><p><video src="/rmt-blog/images/rmp-5-5/generic-line-style.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="자주-쓰는-도구-즐겨찾기"><a class="markdownIt-Anchor" href="#자주-쓰는-도구-즐겨찾기"></a> ⭐ 자주 쓰는 도구 즐겨찾기</h2><p>왼쪽 도구 패널에 즐겨찾기 기능이 추가되었습니다. 자주 쓰는 노선 스타일, 역, 기타 노드를 즐겨찾기에 추가하고 &quot;즐겨찾기만 표시&quot;로 빠르게 필터링할 수 있어 긴 목록에서 반복해서 찾는 시간을 줄일 수 있습니다.</p><p><video src="/rmt-blog/images/rmp-5-5/favorite-tools.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="️-노선-스타일-미리-보기-아이콘"><a class="markdownIt-Anchor" href="#️-노선-스타일-미리-보기-아이콘"></a> 🎛️ 노선 스타일 미리 보기 아이콘</h2><p>노선 스타일 목록에 실제 스타일을 반영한 미리 보기 아이콘이 표시됩니다. 스타일을 선택하기 전에 대략적인 시각 효과를 확인할 수 있어 런던, JR East, MTR, 도시간 철도처럼 스타일이 많은 경우 특히 직관적입니다.</p><p><img src="/rmt-blog/images/rmp-5-5/line-style-icons.png" alt="노선 스타일 미리 보기 아이콘" /></p><hr /><h2 id="고유-속성-복사-및-붙여넣기"><a class="markdownIt-Anchor" href="#고유-속성-복사-및-붙여넣기"></a> 📋 고유 속성 복사 및 붙여넣기</h2><p>오른쪽 클릭 메뉴에 &quot;고유 속성 복사&quot;와 &quot;고유 속성 붙여넣기&quot;가 추가되었습니다. 같은 유형의 역, 같은 유형의 기타 노드, 또는 같은 스타일의 선분 사이에서 이름, 위치, 기타 기본 정보는 그대로 두고 고유 속성만 재사용할 수 있습니다.</p><p><video src="/rmt-blog/images/rmp-5-5/copy-paste-specific-attrs.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="연결된-같은-스타일-선분-한-번에-선택"><a class="markdownIt-Anchor" href="#연결된-같은-스타일-선분-한-번에-선택"></a> 🔗 연결된 같은 스타일 선분 한 번에 선택</h2><p>선분을 더블클릭하면 연결되어 있고 스타일이 같은 모든 선분을 선택할 수 있습니다. 같은 구간의 스타일, 레이어 순서, 속성을 일괄 조정할 때 선분을 하나씩 다중 선택할 필요가 없습니다.</p><p><video src="/rmt-blog/images/rmp-5-5/select-connected-lines.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p><hr /><h2 id="신칸센-스타일"><a class="markdownIt-Anchor" href="#신칸센-스타일"></a> 🚅 신칸센 스타일</h2><p>JR East 신칸센 노선 스타일이 추가되었습니다. 방향 화살표 느낌이 있는 노선을 그릴 수 있으며, 일반적인 선분 유형을 지원하고 종단 장식과 함께 사용할 수 있습니다.</p><p><img src="/rmt-blog/images/rmp-5-5/shinkansen.png" alt="신칸센 스타일" /></p><hr /><h2 id="jr-east-종단-장식"><a class="markdownIt-Anchor" href="#jr-east-종단-장식"></a> 🚉 JR East 종단 장식</h2><p>JR East 단색 스타일과 JR East 단색 크로스해치 패턴 스타일에 종단 장식 설정이 추가되었습니다. “종점” 또는 “다른 선구간” 등의 표시 방식을 선택하고, 장식을 선분의 시작점 또는 끝점에 표시할 수 있습니다.</p><p><img src="/rmt-blog/images/rmp-5-5/jr-east-terminal-decoration-1.png" alt="JR East 종단 장식 1" /></p><p><img src="/rmt-blog/images/rmp-5-5/jr-east-terminal-decoration-2.png" alt="JR East 종단 장식 2" /></p><hr /><h2 id="런던-지하철-노선-표지"><a class="markdownIt-Anchor" href="#런던-지하철-노선-표지"></a> 🚇 런던 지하철 노선 표지</h2><p>런던 지하철 노선 표지 노드가 추가되었습니다. 일반 노선 표지와 도보 표지를 지원하며, 노선명, 도보 목적지, 거리를 입력할 수 있습니다. 여러 표지 항목을 쌓을 수 있어 런던 스타일의 안내와 환승 정보를 만들기 좋습니다.</p><p><img src="/rmt-blog/images/rmp-5-5/london-tube-line-badge.png" alt="런던 지하철 노선 표지" /></p><hr /><h2 id="️-우한-궤도교통-표지"><a class="markdownIt-Anchor" href="#️-우한-궤도교통-표지"></a> 🏙️ 우한 궤도교통 표지</h2><p>우한 궤도교통 노선 표지 노드가 추가되었고, 우한 환승역은 3개 이상 노선의 환승 아이콘과 환승 정보 편집을 지원합니다. 우한 스타일 노선도에서 노선 번호와 환승 도형을 더 완전하게 표현할 수 있습니다.</p><p><img src="/rmt-blog/images/rmp-5-5/wuhan-rt-badges.png" alt="우한 궤도교통 표지" /></p><hr /><h2 id="선전-시설-아이콘"><a class="markdownIt-Anchor" href="#선전-시설-아이콘"></a> 🚏 선전 시설 아이콘</h2><p>선전 철도역, 도시간 철도, 페리, 노면 전차, 공항 시설 아이콘이 추가되어 선전 관련 노선도에서 더 많은 교통 연계 정보를 표시하기 쉬워졌습니다.</p><p><img src="/rmt-blog/images/rmp-5-5/shenzhen-facilities.png" alt="선전 시설 아이콘" /></p><hr /><h2 id="기타-개선"><a class="markdownIt-Anchor" href="#기타-개선"></a> ✨ 기타 개선</h2><ul><li>선분 경로의 데이터 구조와 계산 방식을 리팩터링하여 오프셋, 윤곽선, 외곽선, 둥근 모서리 처리가 더 안정적으로 동작합니다.</li><li>역을 생성할 때 빈 역명을 바로 사용할 수 있어, 나중에 이름을 한꺼번에 입력하거나 역명 없는 초안을 만들 때 유용합니다.</li><li>역 이름을 직접 드래그해 사용자 지정 위치로 이동할 수 있습니다.</li><li>노드 좌표 입력이 더 견고해져 잘못된 값이 프로젝트에 직접 기록되지 않습니다.</li><li>상하이 2024 시설 아이콘을 업데이트했습니다.</li><li>광둥 도시간 철도 스타일에 회색 옵션이 추가되었습니다.</li><li>광저우 지하철 노선 표지가 APM 스타일 라인 박스를 지원합니다.</li><li>베이징 지하철 환승 아이콘을 업데이트하고 위치를 수정했습니다.</li><li>창사 지하철 환승역에 색상 뒤집기 옵션을 추가하고 역명 위치를 수정했습니다.</li><li>캔버스 드래그, 확대/축소, 노드 드래그, 격자선, 선택 강조 표시 등의 경험을 개선했으며, 터치패드와 모바일 조작도 더 편해졌습니다.</li><li>이미지 및 SVG 내보내기 정리와 Safari 호환성을 개선하고, 빈 캔버스, 저작권 표시 옵션, 특수 SVG path 내보내기 문제를 수정했습니다.</li></ul>]]>
     </content>
@@ -251,7 +251,7 @@
       <![CDATA[<p>철도 노선도 그리기 5.5가 출시되었습니다! 이번 업데이트는 더 자유로운 노선 그리기, 더 유연한 스타일 조합, 자주 쓰는 도구 관리, 고유 속성 재사용, 그리고 여러 노선 표지 및 지역 스타일 추가에 초점을 맞췄습니다. 복잡한 노선도를 더 편하게 제작할 수 있습니다.</p>]]>
     </summary>
     <title>철도 노선도 그리기 5.5를 만나보세요!</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.209Z</updated>
   </entry>
   <entry>
     <author>
@@ -269,7 +269,7 @@
       <![CDATA[<p>Вышел Редактор схем линий 5.5! В этом обновлении основное внимание уделено более свободному построению линий, гибкой настройке стилей, избранным инструментам, повторному использованию уникальных атрибутов, а также новым обозначениям линий и региональным стилям, чтобы редактирование сложных схем стало ещё удобнее.</p>]]>
     </summary>
     <title>Встречайте Редактор схем линий 5.5!</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.210Z</updated>
   </entry>
   <entry>
     <author>
@@ -287,7 +287,7 @@
       <![CDATA[<p>地铁线路图绘制器 5.5 来了！本次更新围绕更自由的线路绘制、更灵活的样式组合、常用工具管理、属性复用，以及一批线路标识和地区样式补充展开，让复杂线路图的制作过程更顺手。</p>]]>
     </summary>
     <title>遇见地铁线路图绘制器 5.5！</title>
-    <updated>2026-12-26T10:01:54.982Z</updated>
+    <updated>2026-12-26T12:24:42.210Z</updated>
   </entry>
   <entry>
     <author>
@@ -305,7 +305,7 @@
       <![CDATA[<p>地鐵路綫圖繪製器 5.5 來了！本次更新圍繞更自由的路綫繪製、更靈活的樣式組合、常用工具管理、屬性複用，以及一批路綫標識和地區樣式補充展開，讓複雜路綫圖的製作過程更順手。</p>]]>
     </summary>
     <title>遇見地鐵路綫圖繪製器 5.5！</title>
-    <updated>2026-12-26T10:01:54.982Z</updated>
+    <updated>2026-12-26T12:24:42.210Z</updated>
   </entry>
   <entry>
     <author>
@@ -324,7 +324,7 @@
       <![CDATA[<p>The Rail Map Painter Gallery keeps growing because of support from every contributor. New cities, new lines, and updated works all make the resource library more complete, and they help more users start drawing from existing templates.</p>]]>
     </summary>
     <title>Using AI Agents to Speed Up Resource Review for the Rail Map Painter Gallery</title>
-    <updated>2026-12-26T10:01:54.980Z</updated>
+    <updated>2026-12-26T12:24:42.208Z</updated>
   </entry>
   <entry>
     <author>
@@ -343,7 +343,7 @@
       <![CDATA[<p>La Galería del dibujante de planos ferroviarios sigue creciendo gracias al apoyo de cada colaborador. Las nuevas ciudades, las nuevas líneas y las obras actualizadas hacen más completa la biblioteca de recursos y ayudan a más usuarios a empezar a dibujar a partir de plantillas existentes.</p>]]>
     </summary>
     <title>Uso de agentes de IA para acelerar la revisión de recursos en la Galería del dibujante de planos ferroviarios</title>
-    <updated>2026-12-26T10:01:54.980Z</updated>
+    <updated>2026-12-26T12:24:42.208Z</updated>
   </entry>
   <entry>
     <author>
@@ -362,7 +362,7 @@
       <![CDATA[<p>La Galerie du dessinateur de plans ferroviaires continue de grandir grâce au soutien de chaque contributeur. Les nouvelles villes, les nouvelles lignes et les œuvres mises à jour enrichissent la bibliothèque de ressources et aident davantage d’utilisateurs à démarrer leurs créations à partir de modèles existants.</p>]]>
     </summary>
     <title>Utiliser des agents IA pour accélérer la revue des ressources de la Galerie du dessinateur de plans ferroviaires</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.209Z</updated>
   </entry>
   <entry>
     <author>
@@ -381,6 +381,6 @@
       <![CDATA[<p>地下鉄路線図画家画廊が拡充し続けているのは、すべての投稿者の支えがあるからです。新しい都市、新しい路線、更新された作品が積み重なり、地下鉄路線図画家の資源ライブラリは少しずつ充実し、より多くのユーザーが既存雛形から制作を始められるようになっています。</p>]]>
     </summary>
     <title>人工知能エージェントで地下鉄路線図画家画廊の資源審査を加速</title>
-    <updated>2026-12-26T10:01:54.981Z</updated>
+    <updated>2026-12-26T12:24:42.209Z</updated>
   </entry>
 </feed>
