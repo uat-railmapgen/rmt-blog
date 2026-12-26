@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="ko-KR" data-theme="dark"><head><meta charset="utf-8"><meta name="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index, follow"><title>철도 노선도 그리기 5.5를 만나보세요! · Rail Map Toolkit Blog</title><meta name="description" content="철도 노선도 그리기 5.5가 출시되었습니다! 이번 업데이트는 더 자유로운 노선 그리기, 더 유연한 스타일 조합, 자주 쓰는 도구 관리, 고유 속성 재사용, 그리고 여러 노선 표지 및 지역 스타일 추가에 초점을 맞췄습니다. 복잡한 노선도를 더 편하게 제작할 수 있습니다."><link rel="icon" href="/rmt-blog/favicon.png"><link rel="canonical" href="http://railmapgen.org/rmt-blog/ko-KR/meet-rmp-5-5/"><link rel="preload" href="/rmt-blog/fonts/opensans-regular-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous"><style>@font-face {
+  font-family: 'Open Sans';
+  src: url('/rmt-blog/fonts/opensans-regular-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  size-adjust: 107%;
+  ascent-override: 97%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+</style><link rel="stylesheet" href="/rmt-blog/css/ares.css"><link rel="stylesheet" href="/rmt-blog/css/custom.css"><link rel="stylesheet" href="/rmt-blog/css/vertical-cjk.css"><script>window.__RMT_BLOG_I18N__ = {"currentLang":"ko-KR","homes":{"zh-CN":"/rmt-blog/","zh-HK":"/rmt-blog/zh-HK/","ja-JP":"/rmt-blog/ja-JP/","ko-KR":"/rmt-blog/ko-KR/","en-US":"/rmt-blog/en-US/","fr-FR":"/rmt-blog/fr-FR/","es-ES":"/rmt-blog/es-ES/","ru-RU":"/rmt-blog/ru-RU/"},"pages":{"zh-CN":"/rmt-blog/zh-CN/meet-rmp-5-5/","zh-HK":"/rmt-blog/zh-HK/meet-rmp-5-5/","ja-JP":"/rmt-blog/ja-JP/meet-rmp-5-5/","ko-KR":"/rmt-blog/ko-KR/meet-rmp-5-5/","en-US":"/rmt-blog/en-US/meet-rmp-5-5/","fr-FR":"/rmt-blog/fr-FR/meet-rmp-5-5/","es-ES":"/rmt-blog/es-ES/meet-rmp-5-5/","ru-RU":"/rmt-blog/ru-RU/meet-rmp-5-5/"}};</script><script src="/rmt-blog/js/rmt-runtime.min.js"></script><meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/rmt-blog/atom.xml" title="Rail Map Toolkit Blog" type="application/atom+xml">
+</head><body><div id="page-wrapper"><a class="skip-link" href="#main-content">跳到主要内容</a><div class="wrap"><header class="rm-window__header"><a class="logo-link" href="/rmt-blog/ko-KR/"><img src="/rmt-blog/favicon.png" alt="logo"></a><nav class="site-nav"><div class="nav-main"><div class="nav-primary"><ul class="nav-list hidden-mobile"><li class="nav-item"><a class="nav-link" href="/rmt-blog/ko-KR/">홈</a></li></ul><div class="nav-tools"><div class="language-menu"><button class="language-toggle" type="button"><svg class="icon icon-globe" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm7.5-6.923c-.67.204-1.335.82-1.887 1.855A7.97 7.97 0 0 0 5.145 4H7.5V1.077zM4.09 4a9.267 9.267 0 0 1 .64-1.539 6.7 6.7 0 0 1 .597-.933A7.025 7.025 0 0 0 2.255 4H4.09zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a6.958 6.958 0 0 0-.656 2.5h2.49zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5H4.847zM8.5 5v2.5h2.99a12.495 12.495 0 0 0-.337-2.5H8.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5H4.51zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5H8.5zM5.145 12c.138.386.295.744.468 1.068.552 1.035 1.218 1.65 1.887 1.855V12H5.145zm.182 2.472a6.696 6.696 0 0 1-.597-.933A9.268 9.268 0 0 1 4.09 12H2.255a7.024 7.024 0 0 0 3.072 2.472zM3.82 11a13.652 13.652 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5H3.82zm6.853 3.472A7.024 7.024 0 0 0 13.745 12H11.91a9.27 9.27 0 0 1-.64 1.539 6.688 6.688 0 0 1-.597.933zM8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855A7.97 7.97 0 0 0 10.855 12H8.5zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.65 13.65 0 0 1-.312 2.5zm2.802-3.5a6.959 6.959 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5h2.49zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7.024 7.024 0 0 0-3.072-2.472c.218.284.418.598.597.933zM10.855 4a7.966 7.966 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4h2.355z"></path></svg><span>한국어</span></button><div class="language-dropdown"><a class="language-option" href="/rmt-blog/zh-CN/meet-rmp-5-5/">简体中文</a><a class="language-option" href="/rmt-blog/zh-HK/meet-rmp-5-5/">繁體中文</a><a class="language-option" href="/rmt-blog/ja-JP/meet-rmp-5-5/">日本語</a><a class="language-option" href="/rmt-blog/en-US/meet-rmp-5-5/">English</a><a class="language-option" href="/rmt-blog/fr-FR/meet-rmp-5-5/">Français</a><a class="language-option" href="/rmt-blog/es-ES/meet-rmp-5-5/">Español</a><a class="language-option" href="/rmt-blog/ru-RU/meet-rmp-5-5/">Русский</a></div></div></div><div class="nav-controls"> <div class="theme-switcher"><button class="theme-toggle" type="button" role="switch" aria-pressed="false" aria-label="切换主题"><div class="theme-icon moon-icon"><svg class="icon icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"></path></svg></div><div class="theme-icon sun-icon"><svg class="icon icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path></svg></div></button></div><details class="mobile-menu-details hidden-desktop"><summary class="hamburger-menu" aria-label="nav.menu"><svg class="icon icon-bars" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"></path></svg><span class="menu-text">nav.menu</span></summary><div class="mobile-menu-dropdown"><ul class="mobile-nav-list"><li class="mobile-nav-item"><a class="mobile-nav-link" href="/rmt-blog/ko-KR/">홈</a></li></ul></div></details></div></div></div></nav></header><div class="page-body"><main class="container" id="main-content" tabindex="-1"><div class="post"><article class="post-block"><h1 class="post-title">철도 노선도 그리기 5.5를 만나보세요!</h1><div class="post-info"><time class="post-date dt-published" datetime="2026-06-15T16:00:00.000Z">2026.06.16.</time></div><div class="post-content"><p>철도 노선도 그리기 5.5가 출시되었습니다! 이번 업데이트는 더 자유로운 노선 그리기, 더 유연한 스타일 조합, 자주 쓰는 도구 관리, 고유 속성 재사용, 그리고 여러 노선 표지 및 지역 스타일 추가에 초점을 맞췄습니다. 복잡한 노선도를 더 편하게 제작할 수 있습니다.</p>
+<span id="more"></span>
+<hr />
+<h2 id="임의-각도-선분"><a class="markdownIt-Anchor" href="#임의-각도-선분"></a> 🧭 임의 각도 선분</h2>
+<p>새로운 &quot;임의 각도 선분&quot;에서는 시작점과 끝점의 각도를 각각 설정하고, 시작/끝 오프셋과 둥근 모서리 계수를 조정할 수 있습니다. 45°, 90° 또는 고정 방향에 제한되지 않는 꺾은선을 그릴 수 있어 실제 도면에 더 가까운 노선 흐름을 표현하기 좋습니다.</p>
+<p><video src="/rmt-blog/images/rmp-5-5/ray-guided-line.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p>
+<hr />
+<h2 id="일반-선분-스타일"><a class="markdownIt-Anchor" href="#일반-선분-스타일"></a> 🧱 일반 선분 스타일</h2>
+<p>새로운 &quot;일반 스타일&quot;에서는 여러 선 레이어를 겹쳐 하나의 노선 스타일을 만들 수 있습니다. 각 레이어마다 색상, 너비, 불투명도, 선 끝 모양, 대시 길이, 간격 길이를 설정할 수 있으며, 복사, 정렬, 삭제도 가능합니다. 특수 노선, 범례용 선, 임시 시각안을 만들 때 더 편리합니다.</p>
+<p><video src="/rmt-blog/images/rmp-5-5/generic-line-style.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p>
+<hr />
+<h2 id="자주-쓰는-도구-즐겨찾기"><a class="markdownIt-Anchor" href="#자주-쓰는-도구-즐겨찾기"></a> ⭐ 자주 쓰는 도구 즐겨찾기</h2>
+<p>왼쪽 도구 패널에 즐겨찾기 기능이 추가되었습니다. 자주 쓰는 노선 스타일, 역, 기타 노드를 즐겨찾기에 추가하고 &quot;즐겨찾기만 표시&quot;로 빠르게 필터링할 수 있어 긴 목록에서 반복해서 찾는 시간을 줄일 수 있습니다.</p>
+<p><video src="/rmt-blog/images/rmp-5-5/favorite-tools.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p>
+<hr />
+<h2 id="️-노선-스타일-미리-보기-아이콘"><a class="markdownIt-Anchor" href="#️-노선-스타일-미리-보기-아이콘"></a> 🎛️ 노선 스타일 미리 보기 아이콘</h2>
+<p>노선 스타일 목록에 실제 스타일을 반영한 미리 보기 아이콘이 표시됩니다. 스타일을 선택하기 전에 대략적인 시각 효과를 확인할 수 있어 런던, JR East, MTR, 도시간 철도처럼 스타일이 많은 경우 특히 직관적입니다.</p>
+<p><img src="/rmt-blog/images/rmp-5-5/line-style-icons.png" alt="노선 스타일 미리 보기 아이콘" /></p>
+<hr />
+<h2 id="고유-속성-복사-및-붙여넣기"><a class="markdownIt-Anchor" href="#고유-속성-복사-및-붙여넣기"></a> 📋 고유 속성 복사 및 붙여넣기</h2>
+<p>오른쪽 클릭 메뉴에 &quot;고유 속성 복사&quot;와 &quot;고유 속성 붙여넣기&quot;가 추가되었습니다. 같은 유형의 역, 같은 유형의 기타 노드, 또는 같은 스타일의 선분 사이에서 이름, 위치, 기타 기본 정보는 그대로 두고 고유 속성만 재사용할 수 있습니다.</p>
+<p><video src="/rmt-blog/images/rmp-5-5/copy-paste-specific-attrs.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p>
+<hr />
+<h2 id="연결된-같은-스타일-선분-한-번에-선택"><a class="markdownIt-Anchor" href="#연결된-같은-스타일-선분-한-번에-선택"></a> 🔗 연결된 같은 스타일 선분 한 번에 선택</h2>
+<p>선분을 더블클릭하면 연결되어 있고 스타일이 같은 모든 선분을 선택할 수 있습니다. 같은 구간의 스타일, 레이어 순서, 속성을 일괄 조정할 때 선분을 하나씩 다중 선택할 필요가 없습니다.</p>
+<p><video src="/rmt-blog/images/rmp-5-5/select-connected-lines.mp4" autoplay loop muted playsinline style="max-width: 100%;"></video></p>
+<hr />
+<h2 id="신칸센-스타일"><a class="markdownIt-Anchor" href="#신칸센-스타일"></a> 🚅 신칸센 스타일</h2>
+<p>JR East 신칸센 노선 스타일이 추가되었습니다. 방향 화살표 느낌이 있는 노선을 그릴 수 있으며, 일반적인 선분 유형을 지원하고 종단 장식과 함께 사용할 수 있습니다.</p>
+<p><img src="/rmt-blog/images/rmp-5-5/shinkansen.png" alt="신칸센 스타일" /></p>
+<hr />
+<h2 id="jr-east-종단-장식"><a class="markdownIt-Anchor" href="#jr-east-종단-장식"></a> 🚉 JR East 종단 장식</h2>
+<p>JR East 단색 스타일과 JR East 단색 크로스해치 패턴 스타일에 종단 장식 설정이 추가되었습니다. “종점” 또는 “다른 선구간” 등의 표시 방식을 선택하고, 장식을 선분의 시작점 또는 끝점에 표시할 수 있습니다.</p>
+<p><img src="/rmt-blog/images/rmp-5-5/jr-east-terminal-decoration-1.png" alt="JR East 종단 장식 1" /></p>
+<p><img src="/rmt-blog/images/rmp-5-5/jr-east-terminal-decoration-2.png" alt="JR East 종단 장식 2" /></p>
+<hr />
+<h2 id="런던-지하철-노선-표지"><a class="markdownIt-Anchor" href="#런던-지하철-노선-표지"></a> 🚇 런던 지하철 노선 표지</h2>
+<p>런던 지하철 노선 표지 노드가 추가되었습니다. 일반 노선 표지와 도보 표지를 지원하며, 노선명, 도보 목적지, 거리를 입력할 수 있습니다. 여러 표지 항목을 쌓을 수 있어 런던 스타일의 안내와 환승 정보를 만들기 좋습니다.</p>
+<p><img src="/rmt-blog/images/rmp-5-5/london-tube-line-badge.png" alt="런던 지하철 노선 표지" /></p>
+<hr />
+<h2 id="️-우한-궤도교통-표지"><a class="markdownIt-Anchor" href="#️-우한-궤도교통-표지"></a> 🏙️ 우한 궤도교통 표지</h2>
+<p>우한 궤도교통 노선 표지 노드가 추가되었고, 우한 환승역은 3개 이상 노선의 환승 아이콘과 환승 정보 편집을 지원합니다. 우한 스타일 노선도에서 노선 번호와 환승 도형을 더 완전하게 표현할 수 있습니다.</p>
+<p><img src="/rmt-blog/images/rmp-5-5/wuhan-rt-badges.png" alt="우한 궤도교통 표지" /></p>
+<hr />
+<h2 id="선전-시설-아이콘"><a class="markdownIt-Anchor" href="#선전-시설-아이콘"></a> 🚏 선전 시설 아이콘</h2>
+<p>선전 철도역, 도시간 철도, 페리, 노면 전차, 공항 시설 아이콘이 추가되어 선전 관련 노선도에서 더 많은 교통 연계 정보를 표시하기 쉬워졌습니다.</p>
+<p><img src="/rmt-blog/images/rmp-5-5/shenzhen-facilities.png" alt="선전 시설 아이콘" /></p>
+<hr />
+<h2 id="기타-개선"><a class="markdownIt-Anchor" href="#기타-개선"></a> ✨ 기타 개선</h2>
+<ul>
+<li>선분 경로의 데이터 구조와 계산 방식을 리팩터링하여 오프셋, 윤곽선, 외곽선, 둥근 모서리 처리가 더 안정적으로 동작합니다.</li>
+<li>역을 생성할 때 빈 역명을 바로 사용할 수 있어, 나중에 이름을 한꺼번에 입력하거나 역명 없는 초안을 만들 때 유용합니다.</li>
+<li>역 이름을 직접 드래그해 사용자 지정 위치로 이동할 수 있습니다.</li>
+<li>노드 좌표 입력이 더 견고해져 잘못된 값이 프로젝트에 직접 기록되지 않습니다.</li>
+<li>상하이 2024 시설 아이콘을 업데이트했습니다.</li>
+<li>광둥 도시간 철도 스타일에 회색 옵션이 추가되었습니다.</li>
+<li>광저우 지하철 노선 표지가 APM 스타일 라인 박스를 지원합니다.</li>
+<li>베이징 지하철 환승 아이콘을 업데이트하고 위치를 수정했습니다.</li>
+<li>창사 지하철 환승역에 색상 뒤집기 옵션을 추가하고 역명 위치를 수정했습니다.</li>
+<li>캔버스 드래그, 확대/축소, 노드 드래그, 격자선, 선택 강조 표시 등의 경험을 개선했으며, 터치패드와 모바일 조작도 더 편해졌습니다.</li>
+<li>이미지 및 SVG 내보내기 정리와 Safari 호환성을 개선하고, 빈 캔버스, 저작권 표시 옵션, 특수 SVG path 내보내기 문제를 수정했습니다.</li>
+</ul>
+</div></article></div></main><footer><div class="paginator"><a class="prev" href="/rmt-blog/ja-JP/meet-rmp-5-5/">이전 글</a><a class="next" href="/rmt-blog/ru-RU/meet-rmp-5-5/">다음 글</a></div><!-- Webmention 显示区域--><div class="copyright"><p>© 2025 - 2026 <a href="http://railmapgen.org/rmt-blog">Rail Map Toolkit team</a>, powered by <a href="https://hexo.io/" target="_blank">Hexo</a> and <a href="https://github.com/cytrogen/hexo-theme-ares" target="_blank">hexo-theme-ares</a>.</p></div></footer></div></div></div><a class="back-to-top" href="#top" aria-label="返回顶部"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M3.293 9.707a1 1 0 010-1.414L9.586 2a2 2 0 012.828 0l6.293 6.293a1 1 0 01-1.414 1.414L11 3.414V17a1 1 0 11-2 0V3.414L2.707 9.707a1 1 0 01-1.414 0z"></path></svg></a><script>document.addEventListener('DOMContentLoaded', function() {
+  const codeBlocks = document.querySelectorAll('figure.highlight');
+  
+  codeBlocks.forEach(block => {
+    let caption = block.querySelector('figcaption');
+    if (!caption) {
+      caption = document.createElement('figcaption');
+      block.insertBefore(caption, block.firstChild);
+    }
+
+    const info = document.createElement('div');
+    info.className = 'info';
+    
+    const filename = caption.querySelector('span');
+    if (filename) {
+      filename.className = 'filename';
+      info.appendChild(filename);
+    }
+    
+    const lang = block.className.split(' ')[1];
+    if (lang) {
+      const langSpan = document.createElement('span');
+      langSpan.className = 'lang-name';
+      langSpan.textContent = lang;
+      info.appendChild(langSpan);
+    }
+
+    const sourceLink = caption.querySelector('a');
+    if (sourceLink) {
+      sourceLink.className = 'source-link';
+      info.appendChild(sourceLink);
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'actions';
+
+    const codeHeight = block.scrollHeight;
+    const threshold = 300;
+
+    if (codeHeight > threshold) {
+      block.classList.add('folded');
+      
+      const toggleBtn = document.createElement('button');
+      toggleBtn.textContent = '펼치기';
+      toggleBtn.addEventListener('click', () => {
+        block.classList.toggle('folded');
+        toggleBtn.textContent = block.classList.contains('folded') ? '펼치기' : '접기';
+      });
+      actions.appendChild(toggleBtn);
+    }
+
+    const copyBtn = document.createElement('button');
+    copyBtn.textContent = '복사';
+    copyBtn.addEventListener('click', async () => {
+      const codeLines = block.querySelectorAll('.code .line');
+      const code = Array.from(codeLines)
+        .map(line => line.textContent)
+        .join('\n')
+        .replace(/\n\n/g, '\n');
+      
+      try {
+        await navigator.clipboard.writeText(code);
+        copyBtn.textContent = '복사됨';
+        copyBtn.classList.add('copied');
+        
+        setTimeout(() => {
+          copyBtn.textContent = '복사';
+          copyBtn.classList.remove('copied');
+        }, 3000);
+      } catch (err) {
+        console.error('复制失败:', err);
+        copyBtn.textContent = '복사 실패';
+        
+        setTimeout(() => {
+          copyBtn.textContent = '복사';
+        }, 3000);
+      }
+    });
+    actions.appendChild(copyBtn);
+
+    caption.innerHTML = '';
+    caption.appendChild(info);
+    caption.appendChild(actions);
+
+    const markedLines = block.getAttribute('data-marked-lines');
+    if (markedLines) {
+      const lines = markedLines.split(',');
+      lines.forEach(range => {
+        if (range.includes('-')) {
+          const [start, end] = range.split('-').map(Number);
+          for (let i = start; i <= end; i++) {
+            const line = block.querySelector(`.line-${i}`);
+            if (line) line.classList.add('marked');
+          }
+        } else {
+          const line = block.querySelector(`.line-${range}`);
+          if (line) line.classList.add('marked');
+        }
+      });
+    }
+  });
+});</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script"></script><script>(function() {
+  document.addEventListener('DOMContentLoaded', function() {
+    const backToTopBtn = document.querySelector('.back-to-top');
+    const pageBody = document.querySelector('.page-body');
+
+    const isVerticalMode = () => {
+      return Boolean(pageBody && window.getComputedStyle(pageBody).writingMode === 'vertical-rl');
+    };
+
+    if (pageBody) {
+      pageBody.addEventListener('wheel', function(event) {
+        if (!isVerticalMode() || event.ctrlKey) return;
+        if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+
+        const targetEl = event.target instanceof Element ? event.target : (event.target && event.target.parentElement);
+        const horizontalScroller = targetEl && targetEl.closest('figure.highlight, .post-content > table, .post .e-content > table');
+        if (horizontalScroller && horizontalScroller.scrollHeight > horizontalScroller.clientHeight) {
+          return;
+        }
+
+        let delta = event.deltaY;
+        if (event.deltaMode === 1) {
+          delta *= 40;
+        } else if (event.deltaMode === 2) {
+          delta *= pageBody.clientWidth;
+        }
+
+        event.preventDefault();
+        pageBody.scrollLeft -= delta;
+      }, { passive: false });
+    }
+
+    if (!backToTopBtn) return;
+
+    const toggleButtonVisibility = () => {
+      const scrollOffset = isVerticalMode()
+        ? Math.abs(pageBody.scrollLeft)
+        : (window.pageYOffset || document.documentElement.scrollTop);
+      const shouldShow = scrollOffset > 200;
+
+      if (shouldShow) {
+        backToTopBtn.classList.add('is-visible');
+      } else {
+        backToTopBtn.classList.remove('is-visible');
+      }
+    };
+
+    let ticking = false;
+    const handleScroll = () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          toggleButtonVisibility();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    const scrollToTop = (event) => {
+      event.preventDefault();
+      if (isVerticalMode()) {
+        pageBody.scrollTo({
+          left: 0,
+          behavior: 'smooth'
+        });
+      } else {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('resize', toggleButtonVisibility);
+    if (pageBody) {
+      pageBody.addEventListener('scroll', handleScroll);
+    }
+    backToTopBtn.addEventListener('click', scrollToTop);
+
+    toggleButtonVisibility();
+  });
+})();</script></body></html>

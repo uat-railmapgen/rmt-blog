@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="ja-JP" data-theme="dark"><head><meta charset="utf-8"><meta name="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index, follow"><title>人工知能エージェントで地下鉄路線図画家画廊の資源審査を加速 · Rail Map Toolkit Blog</title><meta name="description" content="地下鉄路線図画家画廊が拡充し続けているのは、すべての投稿者の支えがあるからです。新しい都市、新しい路線、更新された作品が積み重なり、地下鉄路線図画家の資源ライブラリは少しずつ充実し、より多くのユーザーが既存雛形から制作を始められるようになっています。"><link rel="icon" href="/rmt-blog/favicon.png"><link rel="canonical" href="http://railmapgen.org/rmt-blog/ja-JP/rmp-gallery-ai-review/"><link rel="preload" href="/rmt-blog/fonts/opensans-regular-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous"><style>@font-face {
+  font-family: 'Open Sans';
+  src: url('/rmt-blog/fonts/opensans-regular-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  size-adjust: 107%;
+  ascent-override: 97%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+</style><link rel="stylesheet" href="/rmt-blog/css/ares.css"><link rel="stylesheet" href="/rmt-blog/css/custom.css"><link rel="stylesheet" href="/rmt-blog/css/vertical-cjk.css"><script>window.__RMT_BLOG_I18N__ = {"currentLang":"ja-JP","homes":{"zh-CN":"/rmt-blog/","zh-HK":"/rmt-blog/zh-HK/","ja-JP":"/rmt-blog/ja-JP/","ko-KR":"/rmt-blog/ko-KR/","en-US":"/rmt-blog/en-US/","fr-FR":"/rmt-blog/fr-FR/","es-ES":"/rmt-blog/es-ES/","ru-RU":"/rmt-blog/ru-RU/"},"pages":{"zh-CN":"/rmt-blog/zh-CN/rmp-gallery-ai-review/","zh-HK":"/rmt-blog/zh-HK/rmp-gallery-ai-review/","ja-JP":"/rmt-blog/ja-JP/rmp-gallery-ai-review/","ko-KR":"/rmt-blog/ko-KR/rmp-gallery-ai-review/","en-US":"/rmt-blog/en-US/rmp-gallery-ai-review/","fr-FR":"/rmt-blog/fr-FR/rmp-gallery-ai-review/","es-ES":"/rmt-blog/es-ES/rmp-gallery-ai-review/","ru-RU":"/rmt-blog/ru-RU/rmp-gallery-ai-review/"}};</script><script src="/rmt-blog/js/rmt-runtime.min.js"></script><meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/rmt-blog/atom.xml" title="Rail Map Toolkit Blog" type="application/atom+xml">
+</head><body><div id="page-wrapper"><a class="skip-link" href="#main-content">跳到主要内容</a><div class="wrap"><header class="rm-window__header"><a class="logo-link" href="/rmt-blog/ja-JP/"><img src="/rmt-blog/favicon.png" alt="logo"></a><nav class="site-nav"><div class="nav-main"><div class="nav-primary"><ul class="nav-list hidden-mobile"><li class="nav-item"><a class="nav-link" href="/rmt-blog/ja-JP/">ホーム</a></li></ul><div class="nav-tools"><div class="language-menu"><button class="language-toggle" type="button"><svg class="icon icon-globe" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm7.5-6.923c-.67.204-1.335.82-1.887 1.855A7.97 7.97 0 0 0 5.145 4H7.5V1.077zM4.09 4a9.267 9.267 0 0 1 .64-1.539 6.7 6.7 0 0 1 .597-.933A7.025 7.025 0 0 0 2.255 4H4.09zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a6.958 6.958 0 0 0-.656 2.5h2.49zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5H4.847zM8.5 5v2.5h2.99a12.495 12.495 0 0 0-.337-2.5H8.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5H4.51zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5H8.5zM5.145 12c.138.386.295.744.468 1.068.552 1.035 1.218 1.65 1.887 1.855V12H5.145zm.182 2.472a6.696 6.696 0 0 1-.597-.933A9.268 9.268 0 0 1 4.09 12H2.255a7.024 7.024 0 0 0 3.072 2.472zM3.82 11a13.652 13.652 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5H3.82zm6.853 3.472A7.024 7.024 0 0 0 13.745 12H11.91a9.27 9.27 0 0 1-.64 1.539 6.688 6.688 0 0 1-.597.933zM8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855A7.97 7.97 0 0 0 10.855 12H8.5zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.65 13.65 0 0 1-.312 2.5zm2.802-3.5a6.959 6.959 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5h2.49zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7.024 7.024 0 0 0-3.072-2.472c.218.284.418.598.597.933zM10.855 4a7.966 7.966 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4h2.355z"></path></svg><span>日本語</span></button><div class="language-dropdown"><a class="language-option" href="/rmt-blog/zh-CN/rmp-gallery-ai-review/">简体中文</a><a class="language-option" href="/rmt-blog/zh-HK/rmp-gallery-ai-review/">繁體中文</a><a class="language-option" href="/rmt-blog/ko-KR/rmp-gallery-ai-review/">한국어</a><a class="language-option" href="/rmt-blog/en-US/rmp-gallery-ai-review/">English</a><a class="language-option" href="/rmt-blog/fr-FR/rmp-gallery-ai-review/">Français</a><a class="language-option" href="/rmt-blog/es-ES/rmp-gallery-ai-review/">Español</a><a class="language-option" href="/rmt-blog/ru-RU/rmp-gallery-ai-review/">Русский</a></div></div></div><div class="nav-controls"> <div class="theme-switcher"><button class="theme-toggle" type="button" role="switch" aria-pressed="false" aria-label="切换主题"><div class="theme-icon moon-icon"><svg class="icon icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"></path></svg></div><div class="theme-icon sun-icon"><svg class="icon icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path></svg></div></button></div><details class="mobile-menu-details hidden-desktop"><summary class="hamburger-menu" aria-label="nav.menu"><svg class="icon icon-bars" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"></path></svg><span class="menu-text">nav.menu</span></summary><div class="mobile-menu-dropdown"><ul class="mobile-nav-list"><li class="mobile-nav-item"><a class="mobile-nav-link" href="/rmt-blog/ja-JP/">ホーム</a></li></ul></div></details></div></div></div></nav></header><div class="page-body"><main class="container" id="main-content" tabindex="-1"><div class="post"><article class="post-block"><h1 class="post-title">人工知能エージェントで地下鉄路線図画家画廊の資源審査を加速</h1><div class="post-info"><time class="post-date dt-published" datetime="2026-06-06T16:00:00.000Z">2026/06/07</time></div><div class="post-content"><p>地下鉄路線図画家画廊が拡充し続けているのは、すべての投稿者の支えがあるからです。新しい都市、新しい路線、更新された作品が積み重なり、地下鉄路線図画家の資源ライブラリは少しずつ充実し、より多くのユーザーが既存雛形から制作を始められるようになっています。</p>
+<span id="more"></span>
+<p>一方で、資源審査は時間と集中力を大きく使う作業です。各投稿は「見た目が近い」だけではマージできません。公式路線図と照合し、駅名、英語表記、路線の向き、開通状態、参考接続先の信頼性を確認する必要があります。同じ都市の複数の更新課題を、作成時刻順に並べて扱う必要がある場合もあります。メンテナーの時間には限りがあるため、過去しばらくの間、多くの作品を即時に審査できず、結果として滞留が生じていました。</p>
+<p>最近、人工知能エージェントの能力が向上したことで、この作業に新しい進め方を取り入れ始めました。地下鉄路線図画家画廊の資源審査標準作業手順を整理し、その手順に沿って人工知能エージェントに審査を補助してもらっています。具体的には、同一都市のキューを作成し、課題、プルリクエスト、参考接続先、更新図を収集し、公式路線図と照合して検証可能な差分を見つけ、審査結論と返信案を作成します。</p>
+<p>これは審査基準を下げるものでも、人による確認を省略するものでもありません。人工知能エージェントの価値は、反復的で細かく、見落としやすい確認手順を安定して実行できる点にあります。各結論は、可能な限り具体的な路線、区間、駅名、または参考資料の問題に対応させます。マージ、クローズ、ブランチ削除などの最終操作は、標準作業手順に従い、明確な確認後にのみ実行します。</p>
+<p>以下は、最近人工知能エージェントの補助で審査した資源投稿の統計です。</p>
+<p><img src="/rmt-blog/images/rmp-gallery-review-2026/rmp-gallery-ai-gent-summary.ja-JP.png" alt="地下鉄路線図画家画廊の資源投稿審査概要" /></p>
+<p>集計期間は2026年5月1日から2026年6月7日までです。対象は <code>Resources: New work of &lt;city&gt;</code> または <code>Resources: Update work of &lt;city&gt;</code> というタイトルの資源投稿課題のみで、Donation系の課題は含みません。課題数は作品投稿の処理量を示し、プルリクエスト数はボット生成物の処理量を示します。この2つは直接足し合わせるものではありません。</p>
+<p>この期間に、101件の資源課題を処理しました。そのうち74件は既存資源の更新、27件は新規資源投稿です。関連する資源プルリクエストは112件で、28件がマージされ、84件がクローズまたは未マージでした。プルリクエスト数が課題数より多いのは、一部の審査チェーンでボット生成物の再作成、重複投稿の処理、不合格後のプルリクエストクローズが発生するためです。</p>
+<p><img src="/rmt-blog/images/rmp-gallery-review-2026/rmp-gallery-ai-gent-pull-request-outcomes.ja-JP.png" alt="プルリクエストの審査結果" /></p>
+<p>プルリクエストの図表は、追加の資源投稿ではなく、ボット生成物の処理状況を示すものとして分けて掲載しています。</p>
+<p><img src="/rmt-blog/images/rmp-gallery-review-2026/rmp-gallery-ai-gent-weekly.ja-JP.png" alt="週ごとの審査処理量" /></p>
+<p>処理の中心は5月下旬から6月上旬でした。最も多かったのは5月18日から5月24日までの週で、43件の資源課題をクローズし、51件の資源プルリクエストを処理しました。</p>
+<p><img src="/rmt-blog/images/rmp-gallery-review-2026/rmp-gallery-ai-gent-issue-outcomes.ja-JP.png" alt="課題審査結果の分布" /></p>
+<p>101件の資源課題のうち、28件は合格またはマージ済み、49件は投稿者による修正が必要、13件はより良い版が既にあるためクローズ、5件は重複投稿でした。その他に、内容無効または形式無効の少数のケースがありました。</p>
+<p>「修正が必要」は最も多い結果でした。これらの課題をさらに分解すると、問題の多くは主観的な好みではなく、検証可能な細部の誤りに集中していることが分かります。</p>
+<p><img src="/rmt-blog/images/rmp-gallery-review-2026/rmp-gallery-ai-gent-need-fixing-primary-reasons.ja-JP.png" alt="修正が必要な課題の主なクローズ理由" /></p>
+<p>各「修正が必要」課題に主なクローズ理由を1つだけ割り当てると、駅名、英語表記、番号などの文字関連の誤りが最も大きな割合を占めます。典型例として、駅名のスペルミス、公式図と一致しない英語名、誤った路線番号や凡例文字などがあります。</p>
+<p>2番目に多いのは、参考接続先または参考範囲が不適切なケースです。非公式の路線図、個人管理頁、または今回の更新内容をカバーしていない参考接続先が使われることがあります。画廊資源では、作品が公式情報と一致しているか確認できるだけの信頼性が参考資料に必要です。</p>
+<p>このデータは、投稿時に最も役立つのは「より似せる」ことだけではなく、どこを変更したのかを明確に説明し、その変更を信頼できる情報源で示すことだと教えてくれます。駅名、英語表記、路線番号、未開通状態、乗換表記といった細部は、審査で修正が必要になりやすい箇所です。</p>
+<p><img src="/rmt-blog/images/rmp-gallery-review-2026/rmp-gallery-ai-gent-top-cities.ja-JP.png" alt="審査が集中した都市" /></p>
+<p>最近審査が集中した都市には、重慶、広東城際、杭州、済南、ドバイ、高雄、広州、金華・義烏・東陽、深圳、パリなどがあります。一部の都市では短期間に複数の更新課題が作成されたため、同一都市の投稿が互いに上書きされたり重複処理されたりしないよう、キュー化された審査が特に重要でした。</p>
+<p>地下鉄路線図画家画廊に新しい資源を投稿したり、既存資源を更新したりする予定がある場合は、まず中国語の標準作業手順を確認してください。</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/railmapgen/rmp-gallery/blob/main/docs/resources-issue-review-sop-zh.md">リソース更新課題の審査と処理に関する標準作業手順</a></p>
+<p>この文書では、対象となる資源課題、同一都市キューの扱い、合格できるケース、修正が必要なケース、ボット生成物を再作成するタイミング、審査返信と標記の使い方を説明しています。手順を理解することで、より効率よく投稿でき、参考資料、駅名の細部、更新範囲の不明確さによる差し戻しを減らせます。</p>
+<p>地下鉄路線図画家画廊への継続的なご支援に感謝します。より明確な標準作業手順と人工知能エージェントの補助により、審査品質を保ちながら滞留をより早く解消し、信頼できる優れた作品をさらに受け入れられることを期待しています。</p>
+</div></article></div></main><footer><div class="paginator"><a class="prev" href="/rmt-blog/fr-FR/rmp-gallery-ai-review/">前の記事</a><a class="next" href="/rmt-blog/ko-KR/rmp-gallery-ai-review/">次の記事</a></div><!-- Webmention 显示区域--><div class="copyright"><p>© 2025 - 2026 <a href="http://railmapgen.org/rmt-blog">Rail Map Toolkit team</a>, powered by <a href="https://hexo.io/" target="_blank">Hexo</a> and <a href="https://github.com/cytrogen/hexo-theme-ares" target="_blank">hexo-theme-ares</a>.</p></div></footer></div></div></div><a class="back-to-top" href="#top" aria-label="返回顶部"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M3.293 9.707a1 1 0 010-1.414L9.586 2a2 2 0 012.828 0l6.293 6.293a1 1 0 01-1.414 1.414L11 3.414V17a1 1 0 11-2 0V3.414L2.707 9.707a1 1 0 01-1.414 0z"></path></svg></a><script>document.addEventListener('DOMContentLoaded', function() {
+  const codeBlocks = document.querySelectorAll('figure.highlight');
+  
+  codeBlocks.forEach(block => {
+    let caption = block.querySelector('figcaption');
+    if (!caption) {
+      caption = document.createElement('figcaption');
+      block.insertBefore(caption, block.firstChild);
+    }
+
+    const info = document.createElement('div');
+    info.className = 'info';
+    
+    const filename = caption.querySelector('span');
+    if (filename) {
+      filename.className = 'filename';
+      info.appendChild(filename);
+    }
+    
+    const lang = block.className.split(' ')[1];
+    if (lang) {
+      const langSpan = document.createElement('span');
+      langSpan.className = 'lang-name';
+      langSpan.textContent = lang;
+      info.appendChild(langSpan);
+    }
+
+    const sourceLink = caption.querySelector('a');
+    if (sourceLink) {
+      sourceLink.className = 'source-link';
+      info.appendChild(sourceLink);
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'actions';
+
+    const codeHeight = block.scrollHeight;
+    const threshold = 300;
+
+    if (codeHeight > threshold) {
+      block.classList.add('folded');
+      
+      const toggleBtn = document.createElement('button');
+      toggleBtn.textContent = '展開';
+      toggleBtn.addEventListener('click', () => {
+        block.classList.toggle('folded');
+        toggleBtn.textContent = block.classList.contains('folded') ? '展開' : '折り畳む';
+      });
+      actions.appendChild(toggleBtn);
+    }
+
+    const copyBtn = document.createElement('button');
+    copyBtn.textContent = '複写';
+    copyBtn.addEventListener('click', async () => {
+      const codeLines = block.querySelectorAll('.code .line');
+      const code = Array.from(codeLines)
+        .map(line => line.textContent)
+        .join('\n')
+        .replace(/\n\n/g, '\n');
+      
+      try {
+        await navigator.clipboard.writeText(code);
+        copyBtn.textContent = '複写済み';
+        copyBtn.classList.add('copied');
+        
+        setTimeout(() => {
+          copyBtn.textContent = '複写';
+          copyBtn.classList.remove('copied');
+        }, 3000);
+      } catch (err) {
+        console.error('复制失败:', err);
+        copyBtn.textContent = '複写に失敗しました';
+        
+        setTimeout(() => {
+          copyBtn.textContent = '複写';
+        }, 3000);
+      }
+    });
+    actions.appendChild(copyBtn);
+
+    caption.innerHTML = '';
+    caption.appendChild(info);
+    caption.appendChild(actions);
+
+    const markedLines = block.getAttribute('data-marked-lines');
+    if (markedLines) {
+      const lines = markedLines.split(',');
+      lines.forEach(range => {
+        if (range.includes('-')) {
+          const [start, end] = range.split('-').map(Number);
+          for (let i = start; i <= end; i++) {
+            const line = block.querySelector(`.line-${i}`);
+            if (line) line.classList.add('marked');
+          }
+        } else {
+          const line = block.querySelector(`.line-${range}`);
+          if (line) line.classList.add('marked');
+        }
+      });
+    }
+  });
+});</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script"></script><script>(function() {
+  document.addEventListener('DOMContentLoaded', function() {
+    const backToTopBtn = document.querySelector('.back-to-top');
+    const pageBody = document.querySelector('.page-body');
+
+    const isVerticalMode = () => {
+      return Boolean(pageBody && window.getComputedStyle(pageBody).writingMode === 'vertical-rl');
+    };
+
+    if (pageBody) {
+      pageBody.addEventListener('wheel', function(event) {
+        if (!isVerticalMode() || event.ctrlKey) return;
+        if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+
+        const targetEl = event.target instanceof Element ? event.target : (event.target && event.target.parentElement);
+        const horizontalScroller = targetEl && targetEl.closest('figure.highlight, .post-content > table, .post .e-content > table');
+        if (horizontalScroller && horizontalScroller.scrollHeight > horizontalScroller.clientHeight) {
+          return;
+        }
+
+        let delta = event.deltaY;
+        if (event.deltaMode === 1) {
+          delta *= 40;
+        } else if (event.deltaMode === 2) {
+          delta *= pageBody.clientWidth;
+        }
+
+        event.preventDefault();
+        pageBody.scrollLeft -= delta;
+      }, { passive: false });
+    }
+
+    if (!backToTopBtn) return;
+
+    const toggleButtonVisibility = () => {
+      const scrollOffset = isVerticalMode()
+        ? Math.abs(pageBody.scrollLeft)
+        : (window.pageYOffset || document.documentElement.scrollTop);
+      const shouldShow = scrollOffset > 200;
+
+      if (shouldShow) {
+        backToTopBtn.classList.add('is-visible');
+      } else {
+        backToTopBtn.classList.remove('is-visible');
+      }
+    };
+
+    let ticking = false;
+    const handleScroll = () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          toggleButtonVisibility();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    const scrollToTop = (event) => {
+      event.preventDefault();
+      if (isVerticalMode()) {
+        pageBody.scrollTo({
+          left: 0,
+          behavior: 'smooth'
+        });
+      } else {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('resize', toggleButtonVisibility);
+    if (pageBody) {
+      pageBody.addEventListener('scroll', handleScroll);
+    }
+    backToTopBtn.addEventListener('click', scrollToTop);
+
+    toggleButtonVisibility();
+  });
+})();</script></body></html>
