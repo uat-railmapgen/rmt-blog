@@ -2,15 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/info.json</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://railmapgen.org/rmt-blog/images/rmp-gallery-review-2026/stats-summary.json</loc>
     
     <lastmod>2026-12-26</lastmod>
@@ -20,7 +11,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/images/rmp-gallery-review-2026/need-fixing-comments.json</loc>
+    <loc>http://railmapgen.org/rmt-blog/info.json</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -38,34 +29,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/ru-RU/meet-rmp-5-4/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/ru-RU/meet-rmp-5-5/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/ru-RU/rmp-gallery-ai-review/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/zh-CN/localization-unification-and-eight-languages/</loc>
+    <loc>http://railmapgen.org/rmt-blog/images/rmp-gallery-review-2026/need-fixing-comments.json</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -75,15 +39,6 @@
   
   <url>
     <loc>http://railmapgen.org/rmt-blog/zh-CN/meet-rmp-5-4/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/zh-CN/meet-rmp-5-5/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -119,16 +74,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/ru-RU/rmg-7th-newyear/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/zh-HK/meet-rmp-5-5/</loc>
+    <loc>http://railmapgen.org/rmt-blog/zh-CN/meet-rmp-5-5/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -155,6 +101,15 @@
   </url>
   
   <url>
+    <loc>http://railmapgen.org/rmt-blog/zh-HK/meet-rmp-5-5/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://railmapgen.org/rmt-blog/zh-HK/rmp-gallery-ai-review/</loc>
     
     <lastmod>2026-12-26</lastmod>
@@ -164,34 +119,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/fr-FR/meet-rmp-5-4/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/fr-FR/meet-rmp-5-5/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/fr-FR/rmg-7th-newyear/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/fr-FR/rmp-gallery-ai-review/</loc>
+    <loc>http://railmapgen.org/rmt-blog/ja-JP/meet-rmp-5-4/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -218,7 +146,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/ja-JP/meet-rmp-5-4/</loc>
+    <loc>http://railmapgen.org/rmt-blog/ja-JP/rmp-gallery-ai-review/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -227,7 +155,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/ja-JP/rmp-gallery-ai-review/</loc>
+    <loc>http://railmapgen.org/rmt-blog/ko-KR/localization-unification-and-eight-languages/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -246,15 +174,6 @@
   
   <url>
     <loc>http://railmapgen.org/rmt-blog/ko-KR/meet-rmp-5-5/</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/ko-KR/localization-unification-and-eight-languages/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -290,7 +209,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/ja-JP/localization-unification-and-eight-languages/</loc>
+    <loc>http://railmapgen.org/rmt-blog/ru-RU/meet-rmp-5-4/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -299,7 +218,34 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/en-US/localization-unification-and-eight-languages/</loc>
+    <loc>http://railmapgen.org/rmt-blog/ru-RU/rmg-7th-newyear/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/ru-RU/meet-rmp-5-5/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/ru-RU/rmp-gallery-ai-review/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/zh-CN/localization-unification-and-eight-languages/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -317,6 +263,15 @@
   </url>
   
   <url>
+    <loc>http://railmapgen.org/rmt-blog/en-US/localization-unification-and-eight-languages/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://railmapgen.org/rmt-blog/en-US/meet-rmp-5-5/</loc>
     
     <lastmod>2026-12-26</lastmod>
@@ -326,7 +281,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/en-US/rmp-gallery-ai-review/</loc>
+    <loc>http://railmapgen.org/rmt-blog/en-US/rmg-7th-newyear/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -335,7 +290,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/en-US/rmg-7th-newyear/</loc>
+    <loc>http://railmapgen.org/rmt-blog/en-US/rmp-gallery-ai-review/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -380,6 +335,15 @@
   </url>
   
   <url>
+    <loc>http://railmapgen.org/rmt-blog/es-ES/rmp-gallery-ai-review/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://railmapgen.org/rmt-blog/fr-FR/localization-unification-and-eight-languages/</loc>
     
     <lastmod>2026-12-26</lastmod>
@@ -389,7 +353,43 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/es-ES/rmp-gallery-ai-review/</loc>
+    <loc>http://railmapgen.org/rmt-blog/fr-FR/meet-rmp-5-4/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/fr-FR/meet-rmp-5-5/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/fr-FR/rmg-7th-newyear/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/fr-FR/rmp-gallery-ai-review/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/ja-JP/localization-unification-and-eight-languages/</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -407,14 +407,7 @@
 
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/Rail-Map-Toolkit/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/Localization/</loc>
+    <loc>http://railmapgen.org/rmt-blog/tags/Rail-Map-Painter/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -428,21 +421,14 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/Rail-Map-Painter/</loc>
+    <loc>http://railmapgen.org/rmt-blog/tags/Rail-Map-Toolkit/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/Gallery/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/AI/</loc>
+    <loc>http://railmapgen.org/rmt-blog/tags/Localization/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -464,6 +450,20 @@
   
   <url>
     <loc>http://railmapgen.org/rmt-blog/tags/Anniversary/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/Gallery/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/AI/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -519,6 +519,20 @@
   </url>
   
   <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/Galeria/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/IA/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>http://railmapgen.org/rmt-blog/tags/Boite-a-outils-de-plans-ferroviaires/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -534,20 +548,6 @@
   
   <url>
     <loc>http://railmapgen.org/rmt-blog/tags/Mise-a-jour/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/Galeria/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/IA/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -624,6 +624,20 @@
   </url>
   
   <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/%E5%9C%B0%E4%B8%8B%E9%89%84%E8%B7%AF%E7%B7%9A%E5%9B%B3%E5%B7%A5%E5%85%B7%E4%B8%80%E5%BC%8F/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/%E5%A4%9A%E8%A8%80%E8%AA%9E/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>http://railmapgen.org/rmt-blog/tags/%E7%94%BB%E5%BB%8A/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -638,7 +652,14 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%EC%B2%A0%EB%8F%84-%EB%85%B8%EC%84%A0%EB%8F%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0/</loc>
+    <loc>http://railmapgen.org/rmt-blog/tags/%EC%B2%A0%EB%8F%84-%EB%85%B8%EC%84%A0%EB%8F%84-%ED%88%B4%ED%82%B7/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/%EB%8B%A4%EA%B5%AD%EC%96%B4/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -652,14 +673,7 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%EC%B2%A0%EB%8F%84-%EB%85%B8%EC%84%A0%EB%8F%84-%ED%88%B4%ED%82%B7/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%EB%8B%A4%EA%B5%AD%EC%96%B4/</loc>
+    <loc>http://railmapgen.org/rmt-blog/tags/%EC%B2%A0%EB%8F%84-%EB%85%B8%EC%84%A0%EB%8F%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -722,21 +736,28 @@
   </url>
   
   <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%E5%9C%B0%E4%B8%8B%E9%89%84%E8%B7%AF%E7%B7%9A%E5%9B%B3%E5%B7%A5%E5%85%B7%E4%B8%80%E5%BC%8F/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%E5%A4%9A%E8%A8%80%E8%AA%9E/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>http://railmapgen.org/rmt-blog/tags/%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%BE%D1%80-%D1%81%D1%85%D0%B5%D0%BC-%D0%BB%D0%B8%D0%BD%D0%B8%D0%B9/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%81%D1%85%D0%B5%D0%BC-%D0%BB%D0%B8%D0%BD%D0%B8%D0%B9/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%BE%D0%B4/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://railmapgen.org/rmt-blog/tags/%D0%AE%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -807,27 +828,6 @@
   
   <url>
     <loc>http://railmapgen.org/rmt-blog/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%81%D1%85%D0%B5%D0%BC-%D0%BB%D0%B8%D0%BD%D0%B8%D0%B9/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%BE%D0%B4/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://railmapgen.org/rmt-blog/tags/%D0%AE%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
